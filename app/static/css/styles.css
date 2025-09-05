@@ -1,0 +1,31 @@
+/* Estilo base para las alcaldías */
+#map {
+    height: 70vh;
+}
+
+/* Estilo base para las alcaldías */
+.alcaldia {
+    fill: green; /* Color inicial */
+    stroke: #000;    /* Borde */
+    stroke-width: 1px;
+    transition: transform 0.3s ease, fill 0.3s ease; /* Animación suave */
+    transform-origin: center; /* Punto de origen para la transformación */
+}
+  
+/* Efecto al pasar el cursor */
+.alcaldia:hover {
+    fill: #9d0c16; /* Cambia el color al pasar el cursor */
+    transform: scale(1.1); /* Eleva y agranda un poco la alcaldía */
+}
+
+/* Estilo para los nombres de las alcaldías */
+
+.alcaldia-label {
+    font-weight: bold;
+    color: black;
+    background-color: rgba(255, 255, 255, 0.8); /* Fondo semitransparente */
+    padding: 2px 1px;
+    border-radius: 3px;
+    text-align: center;
+    pointer-events: none; /* Evita que interfieran con el hover */
+}

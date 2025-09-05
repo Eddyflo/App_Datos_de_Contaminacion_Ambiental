@@ -1,0 +1,175 @@
+20250115083234491 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+20250115083234491 [33mPress CTRL+C to quit[0m
+20250115083255623 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+20250115083255628 [33mPress CTRL+C to quit[0m
+20250115083338023 127.0.0.1 - - [15/Jan/2025 08:33:38] "GET / HTTP/1.1" 200 -
+20250115083339106 127.0.0.1 - - [15/Jan/2025 08:33:39] "[36mGET /static/css/styles_principal.css HTTP/1.1[0m" 304 -
+20250115083339106 127.0.0.1 - - [15/Jan/2025 08:33:39] "[36mGET /static/img/calidad_aire_cdmx.png HTTP/1.1[0m" 304 -
+20250115083339106 127.0.0.1 - - [15/Jan/2025 08:33:39] "[36mGET /static/css/styles_graficas.css HTTP/1.1[0m" 304 -
+20250115083339179 127.0.0.1 - - [15/Jan/2025 08:33:39] "[36mGET /static/js/grafica_barras.js HTTP/1.1[0m" 304 -
+20250115083339188 127.0.0.1 - - [15/Jan/2025 08:33:39] "[36mGET /static/mapa_cdmx.html HTTP/1.1[0m" 304 -
+20250115083339248 127.0.0.1 - - [15/Jan/2025 08:33:39] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+20250115083339263 127.0.0.1 - - [15/Jan/2025 08:33:39] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+20250115083339450 127.0.0.1 - - [15/Jan/2025 08:33:39] "[36mGET /static/js/alcaldias.json HTTP/1.1[0m" 304 -
+20250115083340347 127.0.0.1 - - [15/Jan/2025 08:33:40] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+20250115083341364 127.0.0.1 - - [15/Jan/2025 08:33:41] "GET / HTTP/1.1" 200 -
+20250115083341407 127.0.0.1 - - [15/Jan/2025 08:33:41] "[36mGET /static/css/styles_principal.css HTTP/1.1[0m" 304 -
+20250115083341414 127.0.0.1 - - [15/Jan/2025 08:33:41] "[36mGET /static/img/calidad_aire_cdmx.png HTTP/1.1[0m" 304 -
+20250115083341416 127.0.0.1 - - [15/Jan/2025 08:33:41] "[36mGET /static/css/styles_graficas.css HTTP/1.1[0m" 304 -
+20250115083341419 127.0.0.1 - - [15/Jan/2025 08:33:41] "[36mGET /static/js/grafica_barras.js HTTP/1.1[0m" 304 -
+20250115083341426 127.0.0.1 - - [15/Jan/2025 08:33:41] "[36mGET /static/mapa_cdmx.html HTTP/1.1[0m" 304 -
+20250115083341453 127.0.0.1 - - [15/Jan/2025 08:33:41] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+20250115083341453 127.0.0.1 - - [15/Jan/2025 08:33:41] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+20250115083341611 127.0.0.1 - - [15/Jan/2025 08:33:41] "[36mGET /static/js/alcaldias.json HTTP/1.1[0m" 304 -
+20250115083400582 EventoDSGE05 cargaGraficas - Presiona el boton de las graficas de co2
+20250115083400582 EventoDSGE_07 cargDatosCo - Se cargan los datos para generar la grafica de co2
+20250115083402628 127.0.0.1 - - [15/Jan/2025 08:34:02] "GET /grafica_co2/2020 HTTP/1.1" 200 -
+20250115083404734 EventoDSGE06 cargaGrafiEvo - Presiona el boton de la grafica de evolucion
+20250115083404734 EventoDSGE_08 cargDatosComp - se cargan los datos de la grafica de comparativa
+20250115083405577 127.0.0.1 - - [15/Jan/2025 08:34:05] "GET /grafica_evolucion HTTP/1.1" 200 -
+20250115083559540 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+20250115083559540 [33mPress CTRL+C to quit[0m
+20250115083607989 127.0.0.1 - - [15/Jan/2025 08:36:07] "GET / HTTP/1.1" 200 -
+20250115083608607 127.0.0.1 - - [15/Jan/2025 08:36:08] "[36mGET /static/css/styles_graficas.css HTTP/1.1[0m" 304 -
+20250115083608607 127.0.0.1 - - [15/Jan/2025 08:36:08] "[36mGET /static/img/calidad_aire_cdmx.png HTTP/1.1[0m" 304 -
+20250115083608607 127.0.0.1 - - [15/Jan/2025 08:36:08] "[36mGET /static/css/styles_principal.css HTTP/1.1[0m" 304 -
+20250115083608628 127.0.0.1 - - [15/Jan/2025 08:36:08] "[36mGET /static/js/grafica_barras.js HTTP/1.1[0m" 304 -
+20250115083608639 127.0.0.1 - - [15/Jan/2025 08:36:08] "[36mGET /static/mapa_cdmx.html HTTP/1.1[0m" 304 -
+20250115083608664 127.0.0.1 - - [15/Jan/2025 08:36:08] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+20250115083608664 127.0.0.1 - - [15/Jan/2025 08:36:08] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+20250115083608844 127.0.0.1 - - [15/Jan/2025 08:36:08] "[36mGET /static/js/alcaldias.json HTTP/1.1[0m" 304 -
+20250115083615702 EventoDSGE_00 mostReportes - se muestran los reportes de la alcaldia seleccionada
+20250115083615703 EventoDSGE_01 cargReportes - se cargan los reportes de la base de datos
+20250115083615858 127.0.0.1 - - [15/Jan/2025 08:36:15] "GET /visualizar_reportes/Miguel%20Hidalgo HTTP/1.1" 200 -
+20250115083615908 127.0.0.1 - - [15/Jan/2025 08:36:15] "[36mGET /static/css/styles_visualizar_reportes.css HTTP/1.1[0m" 304 -
+20250115083615916 127.0.0.1 - - [15/Jan/2025 08:36:15] "[36mGET /static/js/filtro_de_reportes.js HTTP/1.1[0m" 304 -
+20250115083620491 EventoDSGE04 selecNuevaDen - Presiona el boton para abrir el formulario y agregar nueva denuncia
+20250115083620530 127.0.0.1 - - [15/Jan/2025 08:36:20] "GET /nuevo_reporte?alcaldia= HTTP/1.1" 200 -
+20250115083620566 127.0.0.1 - - [15/Jan/2025 08:36:20] "[36mGET /static/css/styles_nuevo_reporte.css HTTP/1.1[0m" 304 -
+20250115083642932 EventoDSGE_02 selecBotnAgre - se selecciono el boton de agregar denuncia para subirla a la base de datos
+20250115083642933 EventoDSGE_03 almDenuncia - se almacena la denuncia en la base de datos
+20250115083647048 ErrorDSGE_00 ErrorGuarDen - Se genero un error al almacenar la denuncia
+20250115083647048 Exception on /agregar_denuncia [POST]
+Traceback (most recent call last):
+  File "C:\Users\eduar\AppData\Local\Programs\Python\Python39\lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\eduar\AppData\Local\Programs\Python\Python39\lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\eduar\AppData\Local\Programs\Python\Python39\lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\eduar\AppData\Local\Programs\Python\Python39\lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+  File "c:\Users\eduar\OneDrive\Escritorio\PROYECTO_CLIMA\app\app.py", line 84, in agregar_denuncia
+    insertar_denuncia(categoria, nombre, descripcion, colonia, calle, numero, alcaldia)
+  File "c:\Users\eduar\OneDrive\Escritorio\PROYECTO_CLIMA\app\app.py", line 119, in insertar_denuncia
+    if connection:
+UnboundLocalError: local variable 'connection' referenced before assignment
+20250115083647074 127.0.0.1 - - [15/Jan/2025 08:36:47] "[35m[1mPOST /agregar_denuncia HTTP/1.1[0m" 500 -
+20250115083718164 EventoDSGE_00 mostReportes - se muestran los reportes de la alcaldia seleccionada
+20250115083718164 EventoDSGE_01 cargReportes - se cargan los reportes de la base de datos
+20250115083718354 127.0.0.1 - - [15/Jan/2025 08:37:18] "GET /visualizar_reportes/Iztapalapa HTTP/1.1" 200 -
+20250115083718387 127.0.0.1 - - [15/Jan/2025 08:37:18] "[36mGET /static/js/filtro_de_reportes.js HTTP/1.1[0m" 304 -
+20250115083718387 127.0.0.1 - - [15/Jan/2025 08:37:18] "[36mGET /static/css/styles_visualizar_reportes.css HTTP/1.1[0m" 304 -
+20250115083934225 EventoDSGE_00 mostReportes - se muestran los reportes de la alcaldia seleccionada
+20250115083934225 EventoDSGE_01 cargReportes - se cargan los reportes de la base de datos
+20250115083934317 127.0.0.1 - - [15/Jan/2025 08:39:34] "GET /visualizar_reportes/Venustiano%20Carranza HTTP/1.1" 200 -
+20250115083934349 127.0.0.1 - - [15/Jan/2025 08:39:34] "[36mGET /static/css/styles_visualizar_reportes.css HTTP/1.1[0m" 304 -
+20250115083934354 127.0.0.1 - - [15/Jan/2025 08:39:34] "[36mGET /static/js/filtro_de_reportes.js HTTP/1.1[0m" 304 -
+20250115084430049 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+20250115084430049 [33mPress CTRL+C to quit[0m
+20250115084434417 127.0.0.1 - - [15/Jan/2025 08:44:34] "GET / HTTP/1.1" 200 -
+20250115084435026 127.0.0.1 - - [15/Jan/2025 08:44:35] "[36mGET /static/css/styles_graficas.css HTTP/1.1[0m" 304 -
+20250115084435026 127.0.0.1 - - [15/Jan/2025 08:44:35] "[36mGET /static/img/calidad_aire_cdmx.png HTTP/1.1[0m" 304 -
+20250115084435026 127.0.0.1 - - [15/Jan/2025 08:44:35] "[36mGET /static/css/styles_principal.css HTTP/1.1[0m" 304 -
+20250115084435048 127.0.0.1 - - [15/Jan/2025 08:44:35] "[36mGET /static/js/grafica_barras.js HTTP/1.1[0m" 304 -
+20250115084435059 127.0.0.1 - - [15/Jan/2025 08:44:35] "[36mGET /static/mapa_cdmx.html HTTP/1.1[0m" 304 -
+20250115084435081 127.0.0.1 - - [15/Jan/2025 08:44:35] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+20250115084435081 127.0.0.1 - - [15/Jan/2025 08:44:35] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+20250115084435292 127.0.0.1 - - [15/Jan/2025 08:44:35] "[36mGET /static/js/alcaldias.json HTTP/1.1[0m" 304 -
+20250115084441077 Exception on /visualizar_reportes/Iztapalapa [GET]
+Traceback (most recent call last):
+  File "C:\Users\eduar\AppData\Local\Programs\Python\Python39\lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\eduar\AppData\Local\Programs\Python\Python39\lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\eduar\AppData\Local\Programs\Python\Python39\lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\eduar\AppData\Local\Programs\Python\Python39\lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+  File "c:\Users\eduar\OneDrive\Escritorio\PROYECTO_CLIMA\app\app.py", line 136, in visualizar_reportes
+    logging.info(f"EventoDSGE_09 selectAlcal - Se selecciono una alcaldia en el mapa"(nombre_alcaldia))
+TypeError: 'str' object is not callable
+20250115084441080 127.0.0.1 - - [15/Jan/2025 08:44:41] "[35m[1mGET /visualizar_reportes/Iztapalapa HTTP/1.1[0m" 500 -
+20250115084454242 Exception on /visualizar_reportes/Miguel Hidalgo [GET]
+Traceback (most recent call last):
+  File "C:\Users\eduar\AppData\Local\Programs\Python\Python39\lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\eduar\AppData\Local\Programs\Python\Python39\lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\eduar\AppData\Local\Programs\Python\Python39\lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\eduar\AppData\Local\Programs\Python\Python39\lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+  File "c:\Users\eduar\OneDrive\Escritorio\PROYECTO_CLIMA\app\app.py", line 136, in visualizar_reportes
+    logging.info(f"EventoDSGE_09 selectAlcal - Se selecciono una alcaldia en el mapa"(nombre_alcaldia))
+TypeError: 'str' object is not callable
+20250115084454242 127.0.0.1 - - [15/Jan/2025 08:44:54] "[35m[1mGET /visualizar_reportes/Miguel%20Hidalgo HTTP/1.1[0m" 500 -
+20250115084613094 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+20250115084613094 [33mPress CTRL+C to quit[0m
+20250115084618053 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+20250115084618061 [33mPress CTRL+C to quit[0m
+20250115084623598 127.0.0.1 - - [15/Jan/2025 08:46:23] "GET / HTTP/1.1" 200 -
+20250115084624245 127.0.0.1 - - [15/Jan/2025 08:46:24] "[36mGET /static/css/styles_graficas.css HTTP/1.1[0m" 304 -
+20250115084624245 127.0.0.1 - - [15/Jan/2025 08:46:24] "[36mGET /static/img/calidad_aire_cdmx.png HTTP/1.1[0m" 304 -
+20250115084624245 127.0.0.1 - - [15/Jan/2025 08:46:24] "[36mGET /static/css/styles_principal.css HTTP/1.1[0m" 304 -
+20250115084624269 127.0.0.1 - - [15/Jan/2025 08:46:24] "[36mGET /static/js/grafica_barras.js HTTP/1.1[0m" 304 -
+20250115084624283 127.0.0.1 - - [15/Jan/2025 08:46:24] "[36mGET /static/mapa_cdmx.html HTTP/1.1[0m" 304 -
+20250115084624310 127.0.0.1 - - [15/Jan/2025 08:46:24] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+20250115084624310 127.0.0.1 - - [15/Jan/2025 08:46:24] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+20250115084624394 127.0.0.1 - - [15/Jan/2025 08:46:24] "[36mGET /static/js/alcaldias.json HTTP/1.1[0m" 304 -
+20250115084627612 EventoDSGE_09 selectAlcal - Se selecciono una alcaldia en el mapa
+20250115084627612 EventoDSGE_00 mostReportes - se muestran los reportes de la alcaldia seleccionada
+20250115084627612 EventoDSGE_01 cargReportes - se cargan los reportes de la base de datos
+20250115084627723 127.0.0.1 - - [15/Jan/2025 08:46:27] "GET /visualizar_reportes/Iztapalapa HTTP/1.1" 200 -
+20250115084627750 127.0.0.1 - - [15/Jan/2025 08:46:27] "[36mGET /static/css/styles_visualizar_reportes.css HTTP/1.1[0m" 304 -
+20250115084627750 127.0.0.1 - - [15/Jan/2025 08:46:27] "[36mGET /static/js/filtro_de_reportes.js HTTP/1.1[0m" 304 -
+20250115085106325 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+20250115085106325 [33mPress CTRL+C to quit[0m
+20250115085118155 127.0.0.1 - - [15/Jan/2025 08:51:18] "GET / HTTP/1.1" 200 -
+20250115085119268 127.0.0.1 - - [15/Jan/2025 08:51:19] "[36mGET /static/css/styles_principal.css HTTP/1.1[0m" 304 -
+20250115085119268 127.0.0.1 - - [15/Jan/2025 08:51:19] "[36mGET /static/img/calidad_aire_cdmx.png HTTP/1.1[0m" 304 -
+20250115085119271 127.0.0.1 - - [15/Jan/2025 08:51:19] "[36mGET /static/css/styles_graficas.css HTTP/1.1[0m" 304 -
+20250115085119277 127.0.0.1 - - [15/Jan/2025 08:51:19] "[36mGET /static/js/grafica_barras.js HTTP/1.1[0m" 304 -
+20250115085119290 127.0.0.1 - - [15/Jan/2025 08:51:19] "[36mGET /static/mapa_cdmx.html HTTP/1.1[0m" 304 -
+20250115085119341 127.0.0.1 - - [15/Jan/2025 08:51:19] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+20250115085119350 127.0.0.1 - - [15/Jan/2025 08:51:19] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+20250115085119572 127.0.0.1 - - [15/Jan/2025 08:51:19] "[36mGET /static/js/alcaldias.json HTTP/1.1[0m" 304 -
+20250115085120394 127.0.0.1 - - [15/Jan/2025 08:51:20] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+20250115085153073 EventoDSGE_09 selectAlcal - Se selecciono una alcaldia en el mapa
+20250115085153075 EventoDSGE_00 mostReportes - se muestran los reportes de la alcaldia seleccionada
+20250115085153075 EventoDSGE_01 cargReportes - se cargan los reportes de la base de datos
+20250115085153173 127.0.0.1 - - [15/Jan/2025 08:51:53] "GET /visualizar_reportes/Milpa%20Alta HTTP/1.1" 200 -
+20250115085153197 127.0.0.1 - - [15/Jan/2025 08:51:53] "[36mGET /static/css/styles_visualizar_reportes.css HTTP/1.1[0m" 304 -
+20250115085153212 127.0.0.1 - - [15/Jan/2025 08:51:53] "[36mGET /static/js/filtro_de_reportes.js HTTP/1.1[0m" 304 -
+20250115085154426 EventoDSGE04 selecNuevaDen - Presiona el boton para abrir el formulario y agregar nueva denuncia
+20250115085154432 127.0.0.1 - - [15/Jan/2025 08:51:54] "GET /nuevo_reporte?alcaldia= HTTP/1.1" 200 -
+20250115085154462 127.0.0.1 - - [15/Jan/2025 08:51:54] "[36mGET /static/css/styles_nuevo_reporte.css HTTP/1.1[0m" 304 -
+20250115085221202 EventoDSGE_02 selecBotnAgre - se selecciono el boton de agregar denuncia para subirla a la base de datos
+20250115085221202 EventoDSGE_03 almDenuncia - se almacena la denuncia en la base de datos
+20250115085221334 127.0.0.1 - - [15/Jan/2025 08:52:21] "[32mPOST /agregar_denuncia HTTP/1.1[0m" 302 -
+20250115085221341 EventoDSGE_09 selectAlcal - Se selecciono una alcaldia en el mapa
+20250115085221342 EventoDSGE_00 mostReportes - se muestran los reportes de la alcaldia seleccionada
+20250115085221342 EventoDSGE_01 cargReportes - se cargan los reportes de la base de datos
+20250115085221428 127.0.0.1 - - [15/Jan/2025 08:52:21] "GET /visualizar_reportes/Xochimilco HTTP/1.1" 200 -
+20250115085221464 127.0.0.1 - - [15/Jan/2025 08:52:21] "[36mGET /static/css/styles_visualizar_reportes.css HTTP/1.1[0m" 304 -
+20250115085221464 127.0.0.1 - - [15/Jan/2025 08:52:21] "[36mGET /static/js/filtro_de_reportes.js HTTP/1.1[0m" 304 -
+20250905113145088 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+20250905113145090 [33mPress CTRL+C to quit[0m

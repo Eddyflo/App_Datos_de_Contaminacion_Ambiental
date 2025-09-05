@@ -1,0 +1,31 @@
+<link rel="stylesheet" href="{{ url_for('static', filename='css/styles_graficas.css') }}">
+<div id="calidad-del-aire-contenedor">
+    <div id="descripcion">
+        <p>Desde 2019, los niveles de CO2 en la Ciudad de México han experimentado variaciones debido a factores como el aumento del tráfico, la actividad industrial y eventos extraordinarios como la pandemia de COVID-19, que reducen temporalmente la contaminación. Aunque en los últimos años se ha logrado una disminución del nivel gracias a políticas ambientales y el fomento de tecnologías más limpias, los niveles de CO2 aún representan un desafío para la salud pública.
+
+            Puedes visualizar cómo han cambiado los niveles de CO2 desde 2019 hasta la actualidad en las gráficas a continuación, donde podrás ver el comportamiento mensual de estos valores.</p>
+    </div>
+
+    <div id="botones-años">
+        <button onclick="cargarGrafica(2019)">2019</button>
+        <button onclick="cargarGrafica(2020)">2020</button>
+        <button onclick="cargarGrafica(2021)">2021</button>
+        <button onclick="cargarGrafica(2022)">2022</button>
+        <button onclick="cargarGrafica(2023)">2023</button>
+        <button onclick="cargarGrafica(2024)">2024</button>
+        <button onclick="cargarGraficaEvolucion()">Evolución 2019-2024</button>
+    </div>
+
+    <div id="graficas">
+        <div class="grafica">
+            <h3>Valores Promedio de CO2 por Mes</h3>
+            <img id="grafica_co2" src="" alt="Gráfica de CO2 por mes" width="700">
+        </div>
+
+        <div class="grafica">
+            <h3>Evolución de CO2 de 2019 a 2024</h3>
+            <img id="grafica_evolucion" src="" alt="Evolución CO2" width="700">
+        </div>
+    </div>
+</div>
+

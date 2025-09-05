@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles_nuevo_reporte.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <title>Registrar Denuncia</title>
+</head>
+<body>
+    <header>
+        <h1>Registrar Denuncia</h1>
+    </header>
+    <div class="container">
+        <div class="title">Registro de incidente</div>
+        <form action="{{ url_for('agregar_denuncia') }}" method="POST">
+            <div class="form-group">
+                <label for="categoria">Categoría</label>
+                <select id="categoria" name="categoria" required>
+                    <option value="" disabled selected>Seleccione una categoría</option>
+                    <option value="Aire">Aire</option>
+                    <option value="Agua">Agua</option>
+                    <option value="Suelo">Suelo</option>
+                    <option value="Acustica">Acústica</option>
+                    <option value="Residuos">Residuos</option>
+                    <option value="Areas verdes">Áreas verdes</option>
+                    <option value="Fauna">Fauna</option>
+                    <option value="Otros">Otros</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="nombre">Nombre</label>
+                <input id="nombre" type="text" name="nombre" placeholder="Ingrese su nombre o un alias" required>
+            </div>
+            <div class="form-group">
+                <label for="alcaldia">Alcaldía</label>
+                <select id="alcaldia" name="alcaldia" required>
+                    <option value="" disabled selected>Seleccione la Alcaldía</option>
+                    <option value="Álvaro Obregón">Álvaro Obregón</option>
+                    <option value="Azcapotzalco">Azcapotzalco</option>
+                    <option value="Benito Juárez">Benito Juárez</option>
+                    <option value="Coyoacán">Coyoacán</option>
+                    <option value="Cuajimalpa de Morelos">Cuajimalpa de Morelos</option>
+                    <option value="Cuauhtémoc">Cuauhtémoc</option>
+                    <option value="Gustavo A. Madero">Gustavo A. Madero</option>
+                    <option value="Iztacalco">Iztacalco</option>
+                    <option value="Iztapalapa">Iztapalapa</option>
+                    <option value="La Magdalena Contreras">La Magdalena Contreras</option>
+                    <option value="Miguel Hidalgo">Miguel Hidalgo</option>
+                    <option value="Milpa Alta">Milpa Alta</option>
+                    <option value="Tláhuac">Tláhuac</option>
+                    <option value="Tlalpan">Tlalpan</option>
+                    <option value="Venustiano Carranza">Venustiano Carranza</option>
+                    <option value="Xochimilco">Xochimilco</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="colonia">Colonia</label>
+                <input id="colonia" type="text" name="colonia" placeholder="Ingrese la colonia" required>
+            </div>
+            <div class="form-group">
+                <label for="calle">Calle</label>
+                <input id="calle" type="text" name="calle" placeholder="Ingrese la calle" required>
+            </div>
+            <div class="form-group">
+                <label for="numero">Número</label>
+                <input id="numero" type="text" name="numero" placeholder="Ingrese el número" required>
+            </div>
+            <div class="form-group">
+                <label for="descripcion">Descripción</label>
+                <textarea id="descripcion" name="descripcion" placeholder="Ingrese la descripción de su denuncia" required></textarea>
+            </div>
+            <div class="form-group">
+                <button type="submit" class="submit-btn">Enviar denuncia</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

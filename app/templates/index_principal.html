@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contaminación Ambiental</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles_principal.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <script>
+        function toggleImage(imageId) {
+            const images = document.querySelectorAll('.dynamic-image');
+            images.forEach(img => img.style.display = 'none');
+            const targetImage = document.getElementById(imageId);
+            if (targetImage) {
+                targetImage.style.display = 'block';
+            }
+        }
+    </script>
+</head>
+<body>
+    <header>
+        <h1>Monitoreo de Contaminación Ambiental</h1>
+    </header>
+
+    <main>
+        <section id="grafica-cambios">
+            <h2>Calidad del Aire</h2>
+            <div id="botones-grafica">
+                <button id="btn-calidad" onclick="toggleImage('grafica-calidad')">Calidad del Aire por Alcaldía</button>
+                <button id="btn-incidentes" onclick="toggleImage('grafica-uv')">Incidentes</button>
+            </div>
+            <div id="imagenes">
+                <div id="grafica-calidad" class="dynamic-image" style="display: none;">
+                    <h3>Calidad del Aire</h3>
+                    <p>Seleccione una alcaldía para ver la calidad del aire:</p>
+                    <div id="pronostico-alcaldia">
+                        <label for="alcaldias">Pronóstico por Alcaldía:</label>
+                        <select id="alcaldias" name="alcaldias">
+                            <!-- Opciones de alcaldías -->
+                            <option value="alvaro-obregon">Álvaro Obregón</option>
+                            <option value="azcapotzalco">Azcapotzalco</option>
+                            <option value="benito-juarez">Benito Juárez</option>
+                            <option value="coyoacan">Coyoacán</option>
+                            <option value="cuajimalpa">Cuajimalpa de Morelos</option>
+                            <option value="cuauhtemoc">Cuauhtémoc</option>
+                            <option value="gustavo-a-madero">Gustavo A. Madero</option>
+                            <option value="iztacalco">Iztacalco</option>
+                            <option value="iztapalapa">Iztapalapa</option>
+                            <option value="magdalena-contreras">Magdalena Contreras</option>
+                            <option value="miguel-hidalgo">Miguel Hidalgo</option>
+                            <option value="milpa-alta">Milpa Alta</option>
+                            <option value="tlahuac">Tláhuac</option>
+                            <option value="tlalpan">Tlalpan</option>
+                            <option value="venustiano-carranza">Venustiano Carranza</option>
+                            <option value="xochimilco">Xochimilco</option>
+                        </select>
+                    </div>
+                    <img src="{{ url_for('static', filename='img/calidad_aire_cdmx.png') }}" alt="Gráfica de calidad del aire" width="500">
+                </div>
+
+                <div id="grafica-uv" class="dynamic-image" style="display: none;">
+                    <h3>Reportes de Incidentes Ambientales por Alcaldía</h3>
+                    <p>Detalles sobre incidentes ambientales en la CDMX.</p>
+                    <iframe src="/static/mapa_cdmx.html" width="100%" height="700px"></iframe>
+                </div>
+            </div>
+        </section>
+
+        <section id="calidad_del_aire">
+            <h2>Calidad del Aire en las últimas 24 horas CDMX</h2>
+            <iframe src="http://www.aire.cdmx.gob.mx/default.php?opc=%27YqBhnmI=%27" width="100%" height="700" style="border:1px solid #ccc;">
+                Tu navegador no soporta iframes.
+            </iframe>
+            <p>
+                Para más información, visita nuestra 
+                <a href="http://www.aire.cdmx.gob.mx/default.php?opc=%27YqBhnmI=%27" target="_blank">página de detalles</a>.
+            </p>
+        </section>
+
+        <section id="Grafica Co2 2019-2024">
+            <h3>Evolución de los Niveles de Contaminación de CO2 (2019-2024)</h3>
+            {% include 'grafica_barras.html' %}
+        </section>
+
+        <script src="{{ url_for('static', filename='js/grafica_barras.js') }}"></script>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Proyecto Contaminación Ambiental</p>
+    </footer>
+</body>
+</html>

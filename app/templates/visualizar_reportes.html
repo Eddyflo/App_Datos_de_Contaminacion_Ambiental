@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Denuncias en {{ nombre }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles_visualizar_reportes.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <script src="{{ url_for('static', filename='js/filtro_de_reportes.js') }}"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Denuncias en {{ nombre }}</h1>
+        </header>
+
+        <!-- Filtro por categoría -->
+        <div class="filter">
+            <label for="categoria">Selecciona una categoría:</label>
+            <select id="categoria" name="categoria" onchange="filtrarPorCategoria()">
+                <option value="Todos" selected>Todos</option>
+                <option value="Aire">Aire</option>
+                <option value="Agua">Agua</option>
+                <option value="Suelo">Suelo</option>
+                <option value="Acustica">Acústica</option>
+                <option value="Residuos">Residuos</option>
+                <option value="Areas verdes">Áreas verdes</option>
+                <option value="Fauna">Fauna</option>
+                <option value="Otros">Otros</option>
+            </select>
+        </div>
+
+        <!-- Lista de denuncias -->
+        <div class="denuncias-list">
+            {% for reporte in reportes %}
+            <div class="denuncia">
+                <h3>{{ reporte[8] }}</h3>
+                <p class="categoria"><strong>Categoría:</strong> {{ reporte[2] }}</p>
+                <p><strong>Alcaldía:</strong> {{ reporte[3] }}</p>
+                <p><strong>Colonia:</strong> {{ reporte[4] }}</p>
+                <p><strong>Calle:</strong> {{ reporte[5] }}</p>
+                <p><strong>Número:</strong> {{ reporte[6] }}</p>
+                <p><strong>Descripción:</strong> {{ reporte[7] }}</p>
+            </div>
+            {% endfor %}
+        </div>
+
+        <!-- Botón para agregar nueva denuncia -->
+        <a href="{{ url_for('nuevo_reporte', alcaldia=nombre) }}" class="agregar-btn">Agregar nueva denuncia</a>
+    </div>
+</body>
+</html>

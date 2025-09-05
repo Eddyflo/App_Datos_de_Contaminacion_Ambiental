@@ -1,2 +1,6 @@
-# App_Datos_de_Contaminacion_Ambiental
-Sistema en linea sobre datos de contaminación ambiental en la CDMX, con apartados de calidad del aire, historicos sobre emisiones de CO2 y ademas un apartado para hacer denuncias  sobre contaminación ambiental.
+# PROYECTOCLIMA
+En este repositorio se creara un programa para consultar la calidad del aire en la CDMX. Además, le permitira al usuario agregar denuncias ciudadanas sobre contaminacion ambiental.
+
+El proyectoe está desarrollado en diferenetes tecnologías Python y Postgresql para el apartado del Backend y HTML, CSS y JavaScript para el apartado del Frontend.
+
+En este proyecto me encargue de realizar todo el Backend por complento desde la creacción de las bases de datos, asi como el diseño de los scripts app, appi_clima, para la conexion con la api de los datos de contaminación en tiempo real, y el despliegue en conjunto de las carpetas static y templates.

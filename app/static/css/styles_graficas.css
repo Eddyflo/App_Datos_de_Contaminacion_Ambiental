@@ -1,0 +1,66 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f8fb;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+#calidad-del-aire-contenedor {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#descripcion p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+#botones-años {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+#botones-años button {
+    padding: 10px 15px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+#botones-años button:hover {
+    background-color: #218838;
+    transform: scale(1.05);
+}
+
+#graficas {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.grafica {
+    width: 45%;
+    text-align: center;
+}
+
+.grafica h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.grafica img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
